@@ -1,0 +1,74 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib/
+lib64/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+*.eggs/
+MANIFEST
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory/
+
+# Unit test / coverage reports
+*.cover
+*.coverage
+*.hypothesis/
+.tox/
+.nox/
+.coverage.*
+nosetests.xml
+coverage.xml
+*.log
+
+# Pytest
+.cache
+
+# Flask instance folder
+instance/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# pyre
+.pyre/
+
+# Virtualenv
+venv/
+ENV/
+env/
+.venv/
+.ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Pycharm specific files
+.idea/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
